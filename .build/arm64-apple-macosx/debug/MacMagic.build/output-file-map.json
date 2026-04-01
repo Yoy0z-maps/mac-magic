@@ -1,0 +1,138 @@
+{
+  "": {
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/primary.swiftdeps"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/AppDelegate.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppDelegate.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppDelegate.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/AutoStartManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AutoStartManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AutoStartManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AutoStartManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AutoStartManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AutoStartManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Layout/AppLayoutConfig.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppLayoutConfig.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppLayoutConfig.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppLayoutConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppLayoutConfig.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/AppLayoutConfig.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Layout/ClapDetector.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/ClapDetector.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/ClapDetector.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/ClapDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/ClapDetector.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/ClapDetector.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Layout/DisplayLayoutManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayLayoutManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayLayoutManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayLayoutManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayLayoutManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayLayoutManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Layout/LayoutTriggerManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutTriggerManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutTriggerManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutTriggerManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutTriggerManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutTriggerManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Layout/WindowPlacer.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/WindowPlacer.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/WindowPlacer.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/WindowPlacer~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/WindowPlacer.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/WindowPlacer.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/NativeChimeManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/NativeChimeManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/NativeChimeManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/NativeChimeManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/NativeChimeManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/NativeChimeManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Preferences/LayoutSettingsView.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutSettingsView.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutSettingsView.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutSettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutSettingsView.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/LayoutSettingsView.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Preferences/PreferencesView.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesView.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesView.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesView~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesView.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesView.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Preferences/PreferencesWindowController.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesWindowController.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesWindowController.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesWindowController.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PreferencesWindowController.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Preferences/SoundSettingsView.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundSettingsView.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundSettingsView.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundSettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundSettingsView.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundSettingsView.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Sound/DeviceMonitor.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DeviceMonitor.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DeviceMonitor.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DeviceMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DeviceMonitor.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DeviceMonitor.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Sound/DisplayMonitor.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayMonitor.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayMonitor.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayMonitor.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/DisplayMonitor.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Sound/PowerMonitor.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PowerMonitor.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PowerMonitor.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PowerMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PowerMonitor.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/PowerMonitor.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Sound/SoundEvent.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundEvent.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundEvent.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundEvent~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundEvent.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundEvent.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/Sound/SoundManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/SoundManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/StatusBarManager.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/StatusBarManager.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/StatusBarManager.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/StatusBarManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/StatusBarManager.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/StatusBarManager.dia"
+  },
+  "/Users/johnhan/Development/MacMagic/Sources/MacMagic/main.swift": {
+    "dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/main.d",
+    "object": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/main.swift.o",
+    "swiftmodule": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/main.swiftdeps",
+    "diagnostics": "/Users/johnhan/Development/MacMagic/.build/arm64-apple-macosx/debug/MacMagic.build/main.dia"
+  }
+}
